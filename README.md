@@ -13,7 +13,6 @@
 
 ## Structure du projet
 
-> *À adapter selon l'organisation réelle de votre dépôt.*
 
 ```text
 LynxEye/
